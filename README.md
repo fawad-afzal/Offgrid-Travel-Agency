@@ -14,9 +14,6 @@ OFFGRID is an international travel-planning website. Assignment 3 upgrades the o
 - `loop-practice.js` — separate do...while demonstration.
 - `media/` — original Assignment 2 images and media assets.
 
-## Setup
-Keep all three HTML files, JavaScript files, CSS, and the `media` folder together. Open `index.html` in a browser. No database or server is required. Before submission, change `ROLL_NUMBER_LAST_DIGIT` in `data.js` to the last digit of your own roll number.
-
 ## How the technologies work together (400–500 words)
 HTML provides the structure of the three OFFGRID pages. The home page introduces the international travel brand and links to the planner and request form. The planner contains controls for searching, filtering, choosing options, entering a budget, and reviewing the quotation. The request page contains labelled form controls, fieldsets, and a confirmation area. Semantic elements such as `header`, `nav`, `main`, `section`, `article`, `form`, and `footer` make the page structure easier to understand.
 
