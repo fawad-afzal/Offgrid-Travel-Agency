@@ -1,5 +1,5 @@
-// Change this to the final digit of your university roll number before submission.
-const ROLL_NUMBER_LAST_DIGIT = 0;
+
+const ROLL_NUMBER_LAST_DIGIT = 8;
 const DISCOUNT_RATE = 5 + ROLL_NUMBER_LAST_DIGIT;
 const SERVICE_CHARGE = 100 + 20 * ROLL_NUMBER_LAST_DIGIT;
 const QUANTITY_LIMIT_FACTOR = 2 + ROLL_NUMBER_LAST_DIGIT;

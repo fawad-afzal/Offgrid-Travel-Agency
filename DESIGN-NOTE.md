@@ -1,4 +1,4 @@
-# OFFGRID Assignment 3 — Design Note
+# OFFGRID Travel Agency — Design Note
 
 ## Three-page sketch
 1. **Home:** OFFGRID logo and navigation; cinematic international-travel hero; brand introduction; featured Santorini, Kyoto and Banff cards; catalogue summary.
@@ -26,6 +26,3 @@
 
 ## Additional business rule
 A plan can contain only one main destination. Stays and experiences can be combined with that destination. This keeps the sample itinerary coherent rather than allowing a single simple plan to mix unrelated destination packages. The planner checks this rule before adding a destination.
-
-## Roll-number configuration
-Before submission, set `ROLL_NUMBER_LAST_DIGIT` in `data.js` to the actual last digit of the student's roll number. The provided value is only a placeholder.

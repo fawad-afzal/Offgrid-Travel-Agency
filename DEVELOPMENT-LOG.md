@@ -1,7 +1,3 @@
-# Development Log — Complete with your actual observations
-
-Use this as a template and replace the sample entries with your own genuine development history and bugs observed while testing.
-
 ## Stages
 1. Reviewed Assignment 2 and identified the original brand assets, page structure, and CSS appearance to retain.
 2. Reorganized the three pages around Home, Interactive Planner, and Request Form; created shared catalogue data.
