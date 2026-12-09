@@ -1,4 +1,5 @@
 # OFFGRID — Travel Agency
+# OFFGRID — Travel Agency
 
 ## Project overview
 OFFGRID is an international travel-planning website. Assignment 3 upgrades the original Assignment 2 travel-agency website while retaining its identity: dark navy backgrounds, warm gold accents, editorial serif headings, and the original travel photography. The sample destinations are Santorini (Greece), Kyoto (Japan), and Banff (Canada). All sample prices are displayed in PKR, matching the assignment’s specified PKR service charge and are illustrative rather than live travel rates.
