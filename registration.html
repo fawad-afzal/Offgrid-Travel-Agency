@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Plan Your Escape | OFFGRID</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">△ OFFGRID</a
+      ><button
+        class="nav-toggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        onclick="toggleNav()"
+      >
+        ☰
+      </button>
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html">Home</a><a href="planner.html">Journeys</a
+        ><a class="active" href="registration.html">Plan Your Escape</a>
+      </nav>
+    </header>
+    <main>
+      <section class="page-hero request-hero">
+        <div>
+          <p class="eyebrow">LET'S MAKE IT HAPPEN</p>
+          <h1>Your next story<br /><em>starts here.</em></h1>
+          <p>
+            Tell us a little about the journey you have in mind. This is a
+            sample request form; no account or payment is required.
+          </p>
+        </div>
+      </section>
+      <section class="section form-section">
+        <div class="form-intro">
+          <p class="eyebrow">TRAVEL ENQUIRY</p>
+          <h2>Plan your escape</h2>
+          <p class="muted">
+            Complete the details below and review your request before
+            submitting.
+          </p>
+        </div>
+        <form id="requestForm" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="fullName">Full name *</label
+              ><input
+                id="fullName"
+                name="fullName"
+                type="text"
+                autocomplete="name"
+              /><small class="error" id="fullNameError"></small>
+            </div>
+            <div class="field">
+              <label for="email">Email address *</label
+              ><input
+                id="email"
+                name="email"
+                type="email"
+                autocomplete="email"
+              /><small class="error" id="emailError"></small>
+            </div>
+            <div class="field">
+              <label for="age">Age *</label
+              ><input
+                id="age"
+                name="age"
+                type="number"
+                min="16"
+                max="65"
+              /><small class="error" id="ageError"></small>
+            </div>
+            <div class="field">
+              <label for="travelDate">Preferred travel date *</label
+              ><input id="travelDate" name="travelDate" type="date" /><small
+                class="error"
+                id="travelDateError"
+              ></small>
+            </div>
+            <div class="field">
+              <label for="destination">Destination of interest *</label
+              ><select id="destination" name="destination">
+                <option value="">Choose a destination</option>
+                <option>Greece – Santorini</option>
+                <option>Japan – Kyoto</option>
+                <option>Canada – Banff</option>
+                <option>Open to suggestions</option></select
+              ><small class="error" id="destinationError"></small>
+            </div>
+            <div class="field">
+              <label for="travellers">Number of travellers</label
+              ><select id="travellers" name="travellers">
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5+</option>
+              </select>
+            </div>
+          </div>
+          <fieldset>
+            <legend>What kind of journey do you prefer? *</legend>
+            <div class="choice-row">
+              <label
+                ><input type="radio" name="travelStyle" value="Adventure" />
+                Adventure</label
+              ><label
+                ><input
+                  type="radio"
+                  name="travelStyle"
+                  value="Culture and discovery"
+                />
+                Culture & discovery</label
+              ><label
+                ><input type="radio" name="travelStyle" value="Relaxation" />
+                Relaxation</label
+              >
+            </div>
+            <small class="error" id="travelStyleError"></small>
+          </fieldset>
+          <fieldset>
+            <legend>
+              What would you like help with? Select at least one. *
+            </legend>
+            <div class="choice-row">
+              <label
+                ><input
+                  type="checkbox"
+                  name="interests"
+                  value="Accommodation"
+                />
+                Accommodation</label
+              ><label
+                ><input type="checkbox" name="interests" value="Experiences" />
+                Experiences</label
+              ><label
+                ><input
+                  type="checkbox"
+                  name="interests"
+                  value="Transport planning"
+                />
+                Transport planning</label
+              >
+            </div>
+            <small class="error" id="interestsError"></small>
+          </fieldset>
+          <div class="field">
+            <label for="comments"
+              >Anything else we should know?
+              <span class="muted">(200 characters max)</span></label
+            ><textarea
+              id="comments"
+              name="comments"
+              maxlength="200"
+              rows="4"
+              placeholder="Share any preferences or special requests…"
+            ></textarea>
+            <div class="character-row">
+              <small class="error" id="commentsError"></small
+              ><small id="charCount">0 / 200</small>
+            </div>
+          </div>
+          <div class="form-actions">
+            <button class="btn btn-gold" type="submit">SUBMIT REQUEST ↗</button
+            ><button class="btn btn-outline" type="reset">RESET FORM</button>
+          </div>
+          <div
+            id="confirmation"
+            class="confirmation"
+            role="status"
+            aria-live="polite"
+            hidden
+          ></div>
+        </form>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <a class="brand" href="index.html">△ OFFGRID</a>
+      <p>Thoughtful travel. Worldwide possibilities.</p>
+    </footer>
+    <script src="registration.js"></script>
+    <script>
+      function toggleNav() {
+        const nav = document.getElementById("mainNav");
+        const btn = document.querySelector(".nav-toggle");
+        const open = nav.classList.toggle("open");
+        btn.setAttribute("aria-expanded", String(open));
+      }
+    </script>
+  </body>
+</html>

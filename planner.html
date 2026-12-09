@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Build Your Journey | OFFGRID</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">△ OFFGRID</a
+      ><button
+        class="nav-toggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        onclick="toggleNav()"
+      >
+        ☰
+      </button>
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html">Home</a
+        ><a class="active" href="planner.html">Journeys</a
+        ><a href="registration.html">Plan Your Escape</a>
+      </nav>
+    </header>
+    <main>
+      <section class="page-hero planner-hero">
+        <div>
+          <p class="eyebrow">DESIGNED AROUND YOU</p>
+          <h1>Build your<br /><em>journey.</em></h1>
+          <p>
+            Choose a destination, find a place to stay and add experiences that
+            make the trip yours. All prices are illustrative and shown in PKR.
+          </p>
+        </div>
+      </section>
+      <section class="section planner-layout">
+        <div class="catalogue">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">THE COLLECTION</p>
+              <h2>Explore the options</h2>
+            </div>
+            <button class="btn btn-outline" id="resetFilters" type="button">
+              Show all
+            </button>
+          </div>
+          <div class="filters">
+            <label class="sr-only" for="searchInput">Search by name</label
+            ><input
+              id="searchInput"
+              type="search"
+              placeholder="Search options…"
+            /><label class="sr-only" for="categoryFilter">Filter category</label
+            ><select id="categoryFilter">
+              <option value="all">All categories</option>
+              <option value="Destination">Destinations</option>
+              <option value="Stay">Stays</option>
+              <option value="Experience">Experiences</option>
+            </select>
+          </div>
+          <p class="muted small" id="resultCount" aria-live="polite"></p>
+          <div id="catalogueGrid" class="planner-grid"></div>
+        </div>
+        <aside class="plan-panel">
+          <div class="plan-panel-head">
+            <p class="eyebrow">YOUR TRIP, YOUR WAY</p>
+            <h2>Your journey</h2>
+            <p class="muted small">
+              Add one destination, then combine stays and experiences.
+            </p>
+          </div>
+          <div id="selectedItems" class="selected-items">
+            <p class="empty-state">
+              Your plan is empty. Add an option to begin.
+            </p>
+          </div>
+          <div class="budget-box">
+            <label for="budgetInput">Your budget (PKR)</label
+            ><input
+              id="budgetInput"
+              type="number"
+              min="0"
+              step="0.01"
+              placeholder="e.g. 2500"
+            />
+            <p id="budgetMessage" class="budget-message" aria-live="polite">
+              Enter a budget to check your plan.
+            </p>
+          </div>
+          <div class="quote-box">
+            <div class="quote-line">
+              <span>Distinct options</span><strong id="distinctCount">0</strong>
+            </div>
+            <div class="quote-line">
+              <span>Subtotal</span><strong id="subtotal">$0.00</strong>
+            </div>
+            <div class="quote-line">
+              <span>Discount</span><strong id="discount">−$0.00</strong>
+            </div>
+            <div class="quote-line">
+              <span>Service charge</span
+              ><strong id="serviceCharge">$0.00</strong>
+            </div>
+            <div class="quote-line total">
+              <span>Estimated total</span><strong id="finalTotal">$0.00</strong>
+            </div>
+            <p class="muted tiny" id="discountNote">
+              Discount applies to 3 or more distinct options.
+            </p>
+          </div>
+          <button
+            class="btn btn-gold btn-full"
+            id="continueButton"
+            type="button"
+          >
+            CONTINUE TO REQUEST ↗</button
+          ><button class="clear-button" id="clearPlan" type="button">
+            Clear my plan
+          </button>
+        </aside>
+      </section>
+      <section class="section section-alt note-section">
+        <p class="eyebrow">A NOTE ON YOUR QUOTE</p>
+        <p>
+          Prices are sample planning estimates, not live flight or hotel
+          availability. Your request lets the OFFGRID team review your preferred
+          itinerary and contact you with next steps.
+        </p>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <a class="brand" href="index.html">△ OFFGRID</a>
+      <p>Thoughtful travel. Worldwide possibilities.</p>
+    </footer>
+    <script src="data.js"></script>
+    <script src="planner.js"></script>
+    <script>
+      function toggleNav() {
+        const nav = document.getElementById("mainNav");
+        const btn = document.querySelector(".nav-toggle");
+        const open = nav.classList.toggle("open");
+        btn.setAttribute("aria-expanded", String(open));
+      }
+    </script>
+  </body>
+</html>
